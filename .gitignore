@@ -1,6 +1,3 @@
 # Fichiers compilés
 bin/
 *.class
-
-# Projet exclu du dépôt
-exemple-exercice/
